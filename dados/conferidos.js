@@ -1,0 +1,27 @@
+// Precos conferidos no Google Voos (ida e volta, 1 adulto, impostos incluidos). O app para de mostrar 14 dias depois de "visto".
+window.CONFERIDOS={"visto":"2026-12-31T17:34","tarifas":[
+  {"tipo":"idavolta","ida":"2027-03-25","volta":"2027-03-28","preco":1787,"aero":"GIG","cia":"LATAM","direto":false,"obs":""},
+  {"tipo":"idavolta","ida":"2027-04-21","volta":"2027-04-25","preco":1887,"aero":"SDU","cia":"LATAM","direto":false,"obs":""},
+  {"tipo":"idavolta","ida":"2027-04-20","volta":"2027-04-25","preco":1558,"aero":"GIG","cia":"Azul","direto":false,"obs":"ida com 3 paradas, 10 h 50"},
+  {"tipo":"idavolta","ida":"2027-05-26","volta":"2027-05-30","preco":1602,"aero":"SDU","cia":"GOL","direto":false,"obs":""},
+  {"tipo":"idavolta","ida":"2027-06-17","volta":"2027-06-20","preco":808,"aero":"SDU","cia":"LATAM","direto":false,"obs":""},
+  {"tipo":"idavolta","ida":"2027-07-15","volta":"2027-07-18","preco":1313,"aero":"SDU","cia":"GOL","direto":false,"obs":""},
+  {"tipo":"idavolta","ida":"2027-09-03","volta":"2027-09-07","preco":1605,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"},
+  {"tipo":"idavolta","ida":"2027-10-08","volta":"2027-10-12","preco":1605,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"},
+  {"tipo":"idavolta","ida":"2027-10-29","volta":"2027-11-02","preco":1477,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"},
+  {"tipo":"idavolta","ida":"2027-11-12","volta":"2027-11-15","preco":996,"aero":"GIG","cia":"LATAM","direto":false,"obs":"ida com 2 paradas, 11 h"},
+  {"tipo":"idavolta","ida":"2027-03-11","volta":"2027-03-14","preco":1095,"aero":"SDU","cia":"GOL","direto":false,"obs":"ida de 4 h"},
+  {"tipo":"idavolta","ida":"2027-03-12","volta":"2027-03-15","preco":1050,"aero":"SDU","cia":"LATAM","direto":false,"obs":"ida de 5 h 35"},
+  {"tipo":"idavolta","ida":"2027-04-08","volta":"2027-04-11","preco":843,"aero":"SDU","cia":"LATAM","direto":false,"obs":"ida de 4 h 15"},
+  {"tipo":"idavolta","ida":"2027-04-09","volta":"2027-04-12","preco":780,"aero":"SDU","cia":"LATAM","direto":false,"obs":"ida de 8 h"},
+  {"tipo":"idavolta","ida":"2027-05-13","volta":"2027-05-16","preco":843,"aero":"SDU","cia":"GOL","direto":false,"obs":"ida de 4 h"},
+  {"tipo":"idavolta","ida":"2027-05-14","volta":"2027-05-17","preco":942,"aero":"SDU","cia":"GOL","direto":false,"obs":"ida de 4 h"},
+  {"tipo":"idavolta","ida":"2027-08-12","volta":"2027-08-15","preco":744,"aero":"SDU","cia":"GOL","direto":false,"obs":"ida de 4 h 20"},
+  {"tipo":"idavolta","ida":"2027-08-12","volta":"2027-08-15","preco":901,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"},
+  {"tipo":"idavolta","ida":"2027-08-13","volta":"2027-08-16","preco":942,"aero":"SDU","cia":"GOL","direto":false,"obs":"ida de 4 h"},
+  {"tipo":"idavolta","ida":"2027-08-13","volta":"2027-08-16","preco":1061,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"},
+  {"tipo":"idavolta","ida":"2027-09-16","volta":"2027-09-19","preco":843,"aero":"SDU","cia":"GOL","direto":false,"obs":"ida de 4 h 20"},
+  {"tipo":"idavolta","ida":"2027-09-16","volta":"2027-09-19","preco":1605,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"},
+  {"tipo":"idavolta","ida":"2027-09-17","volta":"2027-09-20","preco":879,"aero":"SDU","cia":"LATAM","direto":false,"obs":"ida de 11 h"},
+  {"tipo":"idavolta","ida":"2027-09-17","volta":"2027-09-20","preco":1477,"aero":"GIG","cia":"GOL","direto":null,"obs":"ida direta"}
+]};

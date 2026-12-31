@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumo a Porto</title>
+<meta name="description" content="Passagens do Rio para Porto Seguro em 2027: a melhor época, com datas, preços e hospedagem média.">
+<meta property="og:title" content="Rumo a Porto">
+<meta property="og:description" content="A melhor época para ir do Rio a Porto Seguro em 2027, com datas, passagem e hospedagem.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231e28be'/%3E%3Cpath transform='rotate(45 12 12) translate(3.6 3.6) scale(.7)' fill='%23fff' d='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap">
+<style>
+:root{--azul:#1e28be;--lav:#d7dbff;--navy:#181a33;--tinta2:#565a78;--linha:#e3e5f2;--papel:#fff;--hosp:#8c9df0;--ok:#157a4a;--alerta:#a34a00}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.5 Outfit,"Segoe UI",sans-serif;color:var(--navy);background:var(--papel)}
+a{color:var(--azul)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:8px}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,p{margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:500;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+.sub{color:var(--tinta2);max-width:62ch;margin-top:12px}
+[hidden]{display:none!important}
+
+/* céu */
+.ceu{position:relative;overflow:hidden;isolation:isolate;color:#fff;background:linear-gradient(#2737c9 0,#3a4dd8 45%,#4d63e0 66%,#8fa2f4 84%,#c3cdfb 100%);padding-bottom:210px}
+.ceu img{position:absolute;pointer-events:none;user-select:none;z-index:-1}
+.n1{width:860px;left:max(52%,560px);top:70px;animation:voa 70s ease-in-out infinite alternate}
+.n2{width:560px;left:-440px;top:330px;animation:voa 95s ease-in-out infinite alternate-reverse}
+.mar{left:0;width:100%;min-width:1100px;bottom:-250px;-webkit-mask:linear-gradient(#0000 52%,#000 66%);mask:linear-gradient(#0000 52%,#000 66%)}
+.ceu::after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(#fff0,#fff);z-index:-1}
+@keyframes voa{to{transform:translateX(70px)}}
+@media (prefers-reduced-motion:reduce){.ceu img{animation:none}html{scroll-behavior:auto}}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+.marca{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:500;letter-spacing:-.02em}
+.marca svg{width:26px;transform:rotate(45deg)}
+.marca,header>:last-child{white-space:nowrap}
+@media(max-width:480px){header{gap:10px}.marca{font-size:18px;gap:7px}.marca svg{width:20px}header>:last-child{font-size:13px}}
+#quando{font-size:15px}
+.hero{padding-top:clamp(20px,4vh,48px);max-width:660px}
+h1{font-size:clamp(44px,7vw,80px);font-weight:500;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+.preco{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-top:26px}
+.preco b{font-size:clamp(38px,5vw,54px);font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.preco span,.porque{font-size:18px}
+.porque{margin-top:18px;max-width:42ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.bt{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--azul);color:#fff;font-weight:500;text-decoration:none;border:0;cursor:pointer}
+.bt:hover{background:#141c93}
+.bt.claro{background:#fff;color:var(--azul)}
+.bt.claro:hover{background:var(--lav)}
+
+/* filtros */
+.filtros{position:relative;z-index:2;margin-top:-104px;background:#fff;border-radius:24px;box-shadow:0 18px 50px #1e28be2e;padding:20px 26px;display:flex;flex-wrap:wrap;gap:18px 34px;align-items:end;justify-content:space-between}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{padding:0;font-size:14px;color:var(--tinta2);margin-bottom:6px}
+.seg{display:flex;background:#eff0fb;border-radius:99px;padding:3px}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:block;padding:8px 15px;border-radius:99px;white-space:nowrap}
+.seg input:checked+span{background:var(--azul);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--azul);outline-offset:2px}
+.passo{display:flex;align-items:center;gap:4px;background:#eff0fb;border-radius:99px;padding:3px}
+.passo button{width:40px;height:40px;border:0;border-radius:50%;background:#fff;color:var(--azul);font-size:20px;cursor:pointer}
+.passo output{min-width:32px;text-align:center;font-weight:500}
+.chk{display:flex;align-items:center;gap:10px;min-height:46px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--azul)}
+
+section{padding-top:clamp(64px,9vw,104px)}
+/* bilhete do topo e trechos */
+.bilhete{margin-top:26px;background:#fff;color:var(--navy);border-radius:24px;padding:8px 24px 20px;box-shadow:0 18px 50px #1e28be3d;max-width:540px}
+.tr{display:grid;grid-template-columns:52px 1fr auto;gap:0 12px;align-items:baseline;padding:12px 0 10px}
+.bilhete .tr+.tr,.voo .tr+.tr{border-top:1px solid var(--linha)}
+.tr b{font-weight:500;color:var(--tinta2)}
+.tr .d{font-size:20px;font-weight:500;letter-spacing:-.01em}
+.tr small{grid-column:2;grid-row:2;color:var(--tinta2);font-size:14px}
+.tr .tp{grid-column:3;grid-row:1;font-weight:500}
+dl{margin:0}
+dl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:3px 0}
+dt{color:var(--tinta2);font-size:15px}dt small{display:block}
+dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tot{margin-top:4px;border-top:1px solid var(--linha);padding-top:8px!important}
+.tot dt{color:var(--navy);font-weight:500;font-size:16px}
+.tot dd{font-size:26px;font-weight:600;letter-spacing:-.01em;font-variant-numeric:normal;line-height:1.2}
+.bilhete dl{border-top:1px solid var(--linha);padding-top:8px}
+.bilhete .acoes{margin:14px 0 10px}.bilhete>small{font-size:14px;color:var(--tinta2)}
+
+/* ano */
+.leg{display:flex;flex-wrap:wrap;gap:8px 24px;margin:26px 0 14px;font-size:15px;color:var(--tinta2)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--azul);margin-right:8px}
+.leg i.h{background:var(--hosp)}
+.ano{position:relative;display:grid;grid-template-columns:56px 1fr}
+.eixo{position:relative;height:280px;font-size:13px;color:var(--tinta2);font-variant-numeric:tabular-nums}
+.eixo span{position:absolute;right:12px;transform:translateY(50%)}
+.meses{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.gr{position:absolute;left:0;right:0;height:1px;background:var(--linha)}
+.mes{position:relative;border:0;background:none;padding:0 0 10px;cursor:pointer;border-radius:14px}
+.mes:hover{background:#1e28be0b}
+.mes[aria-pressed=true]{background:var(--lav)}
+.plot{position:relative;display:block;height:280px}
+.col{position:absolute;bottom:0;left:50%;width:24px;margin-left:-12px;display:flex;flex-direction:column;gap:2px}
+.col i{display:block;background:var(--azul)}.col i.h{background:var(--hosp)}.col i:first-child{border-radius:4px 4px 0 0}
+.val{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:600}
+.mes strong{display:block;font-weight:500;margin-top:8px}
+.chuva{font-size:13px;color:var(--tinta2);line-height:1.3}
+.chuva::before{content:"";display:block;width:calc(var(--c)*2.6px);height:calc(var(--c)*2.6px);border-radius:0 50% 50% 50%;transform:rotate(45deg);background:var(--hosp);margin:0 auto 9px}
+.gota{height:52px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.gota::before{flex:none}
+.gota{display:block;padding-top:calc(30px - var(--c)*2.6px)}
+.nota{font-size:14px;color:var(--tinta2);margin-top:16px;max-width:80ch}
+.dica{position:absolute;z-index:5;pointer-events:none;background:var(--navy);color:#fff;border-radius:12px;padding:10px 14px;font-size:14px;width:max-content;max-width:250px;transform:translate(-50%,-100%)}
+
+/* viagens */
+.topo{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 24px}
+.link{border:0;background:none;color:var(--azul);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:12px 0}
+.lista{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--linha)}
+.of{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 210px;gap:18px 48px;align-items:start;padding:22px 0;border-bottom:1px solid var(--linha)}
+.of small{font-size:14px;color:var(--tinta2);line-height:1.45}
+.voo .tr:first-child{padding-top:0}.obs{display:block}
+.ir{display:flex;flex-direction:column;gap:8px}
+.ir .bt{min-height:44px;padding:0 16px;font-size:15px;justify-content:center;text-align:center}
+.baixou{color:var(--ok)!important}.subiu{color:var(--alerta)!important}
+.vazio{padding:28px 0;color:var(--tinta2)}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tags span{font-size:14px;padding:3px 12px;border-radius:99px;background:var(--lav);color:var(--azul)}
+.tags .feriado{background:var(--azul);color:#fff}
+.folgas{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--linha)}
+.folgas li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:4px 32px;align-items:center;padding:14px 0;border-bottom:1px solid var(--linha)}
+.folgas b{font-weight:500;font-size:18px}
+.folgas small{display:block;font-size:14px;color:var(--tinta2);font-weight:400}
+.pf{font-size:20px;font-weight:600}.pf.sem{font-size:15px;font-weight:400;color:var(--tinta2)}
+.lk{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:flex-end;text-align:right}
+
+/* sites + histórico */
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+table{width:100%;border-collapse:collapse;margin-top:22px}
+th{font-weight:400;text-align:left;color:var(--tinta2);font-size:14px}
+th,td{padding:11px 0;border-bottom:1px solid var(--linha)}
+th:last-child,td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+td small{display:block;color:var(--tinta2)}
+.erro{color:var(--alerta)!important}
+.fora{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
+#hist{position:relative;margin-top:22px}
+#hist svg{display:block;width:100%;height:auto;overflow:visible}
+footer{margin-top:104px;background:var(--azul);color:#fff;padding:40px 0;font-size:14px}
+footer a{color:#fff}
+footer p{max-width:85ch}footer p+p{margin-top:8px}
+
+@media (max-width:860px){
+  .duas{grid-template-columns:1fr;gap:0}
+  .duas>div+div{padding-top:64px}
+  .of{grid-template-columns:minmax(0,1fr);gap:16px}
+}
+@media (max-width:620px){
+  .folgas li{grid-template-columns:minmax(0,1fr) auto}.pf{text-align:right}.pf.sem{max-width:130px}.lk{grid-column:1/-1;justify-content:flex-start;text-align:left}
+  .seg{flex-wrap:wrap;border-radius:22px}
+  .w{width:calc(100% - 32px)}
+  .n1{top:auto;bottom:90px;left:60px;width:560px}.n2{display:none}
+  .ceu{padding-bottom:300px}
+  .filtros{padding:18px;gap:16px}
+  .seg span{padding:8px 11px;font-size:15px}
+  .ano{grid-template-columns:1fr}
+  .eixo{display:none}
+  .mes strong{font-size:13px}
+  .val{font-size:12px}
+  .val{font-size:11px;letter-spacing:-.02em}.col{width:16px;margin-left:-8px}.dd{display:none}.chuva{font-size:13px}.bilhete{padding:6px 18px 18px}.tr{grid-template-columns:44px 1fr auto;gap:0 8px}.tr .d{font-size:18px}
+}
+</style>
+</head>
+<body>
+<div class="ceu">
+  <img class="n2" src="img/nuvem-b.png" alt="">
+  <img class="n1" src="img/nuvem-a.png" alt="">
+  <img class="mar" src="img/mar-de-nuvens.png" alt="">
+  <div class="w">
+    <header>
+      <div class="marca"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>rumo a porto</div>
+      <div id="quando"></div>
+    </header>
+    <div class="hero" id="hero" aria-live="polite"></div>
+  </div>
+</div>
+
+<main class="w">
+  <form class="filtros" id="filtros" onsubmit="return false">
+    <fieldset><legend>Quando</legend><div class="seg">
+      <label><input type="radio" name="quando" value="folgas" checked><span>Fim de semana e feriado</span></label>
+      <label><input type="radio" name="quando" value="fds"><span>Só fim de semana</span></label>
+      <label><input type="radio" name="quando" value="feriado"><span>Só feriado</span></label>
+      <label><input type="radio" name="quando" value="ferias"><span>Férias jun/jul</span></label>
+      <label><input type="radio" name="quando" value="todas"><span>Qualquer dia</span></label></div></fieldset>
+    <fieldset><legend>Quantas pessoas</legend>
+      <div class="passo"><button type="button" data-p="-1" aria-label="Menos uma pessoa">−</button><output id="pess">1</output><button type="button" data-p="1" aria-label="Mais uma pessoa">+</button></div></fieldset>
+    <fieldset><legend>Saindo do Rio por</legend><div class="seg">
+      <label><input type="radio" name="aero" value="" checked><span>Qualquer</span></label>
+      <label><input type="radio" name="aero" value="GIG"><span>Galeão</span></label>
+      <label><input type="radio" name="aero" value="SDU"><span>S. Dumont</span></label></div></fieldset>
+
+    <fieldset><legend>Onde ficar</legend><div class="seg">
+      <label><input type="radio" name="hosp" value="hotel" checked><span>Hotel</span></label>
+      <label><input type="radio" name="hosp" value="casa"><span>Casa ou apê</span></label>
+      <label><input type="radio" name="hosp" value="hostel"><span>Hostel</span></label></div></fieldset>
+    <label class="chk"><input type="checkbox" name="direto">Só voo direto</label>
+  </form>
+
+  <section>
+    <h2>O ano visto de cima</h2>
+    <p class="sub" id="anosub"></p>
+    <div class="leg"><span><i></i>Passagem, ida e volta</span><span><i class="h"></i>Hospedagem</span></div>
+    <div class="ano" id="ano"></div>
+    <p class="nota" id="regra"></p>
+  </section>
+
+  <section id="ofertas">
+    <div class="topo"><h2 id="tit"></h2><div class="seg" role="group" aria-label="Ordenar por"><label><input type="radio" name="ordem" value="passagem" checked><span>Menor passagem</span></label><label><input type="radio" name="ordem" value="total"><span>Menor total</span></label></div></div>
+    <button class="link" id="limpa" hidden>Ver o ano todo</button>
+    <ul class="lista" id="lista"></ul>
+    <button class="link" id="mais" hidden>Mostrar mais ofertas</button>
+  </section>
+
+  <section>
+    <h2>Folgas de 2027</h2>
+    <p class="sub">A passagem de ida e volta mais barata, por pessoa, para cada feriado, só durante a folga: saindo no máximo na véspera e voltando no último dia. Toda viagem tem de 3 a 5 noites; nos fins de semana, a saída é na quinta ou na sexta e a volta no domingo ou na segunda.</p>
+    <ul class="folgas" id="folgas"></ul>
+  </section>
+
+  <section class="duas">
+    <div><h2>Site por site</h2><p class="sub">A menor tarifa de cada um, com qualquer duração.</p><div id="sites"></div></div>
+    <div><h2>O preço ao longo dos dias</h2><p class="sub">Menor ida e volta a cada busca, de março em diante e com qualquer duração.</p><div id="hist"></div></div>
+  </section>
+</main>
+
+<footer><div class="w">
+  <p>Os preços são os que cada site publicou nos últimos 10 dias, por adulto. A hospedagem é a diária média de cada mês publicada pelo <a href="https://www.momondo.com.br/hoteis/porto-seguro">Momondo</a>. Tarifa muda rápido: confirme o valor final, taxas e bagagem no site antes de comprar.</p>
+  <p>Clima: <a href="https://open-meteo.com/">Open-Meteo</a>. Fotos de nuvens em domínio público (CC0): <a href="https://stocksnap.io/photo/sky-clouds-ERWF7IMSRX">StockSnap</a>, <a href="https://wordpress.org/photos/photo/852652efe0/">Michelle Frechette</a> e <a href="https://wordpress.org/photos/photo/3756abf70a/">Fuad Hasan</a>.</p>
+</div></footer>
+
+<script src="dados/dados.js"></script>
+<script src="dados/conferidos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
